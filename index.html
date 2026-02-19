@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Светлана Грицаненко — Кабинет клиентки</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 60px 20px;
+    background: #1e293b;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+.button {
+    display: inline-block;
+    margin: 20px;
+    padding: 15px 30px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.card {
+    background: #1e293b;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Светлана Грицаненко</h1>
+    <p>Приложение для клиенток</p>
+</header>
+
+<div class="card">
+    <h3>Беременность</h3>
+    <p>Безопасные тренировки и поддержка</p>
+</div>
+
+<div class="card">
+    <h3>Восстановление после родов</h3>
+    <p>Работа с тазовым дном и диастазом</p>
+</div>
+
+<div class="card">
+    <h3>Онкореабилитация</h3>
+    <p>Физическое восстановление</p>
+</div>
+
+<a href="https://t.me/yourtelegram" class="button">Записаться</a>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
